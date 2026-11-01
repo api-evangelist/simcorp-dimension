@@ -1,4 +1,4 @@
-# SimCorp Dimension (simcorp-dimension)
+# SimCorp Dimension
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,113 +64,130 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Investment management software solution providing APIs for portfolio management, accounting, risk management, and investment operations. SimCorp Dimension is part of the SimCorp One integrated platform, offering Web APIs, Data Distribution APIs, and Streaming APIs through the SimCorp Integration Model (SIM) for front-to-back office investment management.
+SimCorp Dimension is the investment management system at the core of SimCorp One, the front-to-back platform SimCorp A/S (Copenhagen; part of Deutsche Boerse Group) sells to asset managers, insurers, pension funds, sovereign wealth funds and central banks. Its integration surface is the SimCorp Integration Model (SIM), which SimCorp presents as three API families — Web APIs for synchronous HTTP access, Data Distribution APIs for bulk and channel-based data sharing, and Streaming APIs for real-time, event-driven delivery — spanning portfolio management, trading and compliance, risk and performance, accounting, operations, data management and regulatory reporting. The reference documentation, Swagger documentation, example code and standardized Message Format Models are published on the SimCorp Data Model Portal at thesim.dev, which is credential-gated: SimCorp employees sign in with corporate SSO, and clients, vendors and partners sign in with a portal account SimCorp issues. No OpenAPI, AsyncAPI, GraphQL SDL or WSDL is reachable anonymously, and there is no self-service sign-up, trial or published pricing — API access follows from a SimCorp One licence.
 
-**URL:** [Visit APIs.json URL](https://www.simcorp.com)
+**Areas:** Accounting · Asset Management · Compliance · Data Distribution · Enterprise Software · Financial Data · Financial Technology · Investment Management · Portfolio Management · Risk Management · SimCorp One · Streaming
 
-## Tags:
+## SimCorp Dimension on APIs.io
 
- - Accounting, Asset Management, Compliance, Data Distribution, Enterprise Software, Financial Data, Financial Technology, Investment Management, Portfolio Management, Risk Management, SimCorp One, Streaming, Trading
+Everything profiled for SimCorp Dimension is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/simcorp-dimension/](https://apis.io/providers/simcorp-dimension/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (3)
 
-- **Created:** 2024
-- **Modified:** 2026-04-18
+- [SimCorp Dimension Web API](https://apis.io/apis/simcorp-dimension/simcorp-dimension-web-api/) — Web API providing HTTP-based interfaces for accessing and manipulating SimCorp Dimension data in real time, supporting stateless RESTful operations across…
+- [SimCorp Dimension Data Distribution API](https://apis.io/apis/simcorp-dimension/simcorp-dimension-data-distribution-api/) — API for distributing and sharing investment data across integrated systems, supporting event streaming channels and direct data access from SimCorp…
+- [SimCorp Dimension Streaming API](https://apis.io/apis/simcorp-dimension/simcorp-dimension-streaming-api/) — Real-time streaming API for delivering live investment data, market updates and event-driven notifications from SimCorp Dimension. Named by SimCorp on the…
 
-## APIs
+### Published properties
 
-### SimCorp Dimension Data API
-RESTful API for accessing portfolio data, positions, transactions, and market data from SimCorp Dimension.
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-**Human URL:** [https://www.simcorp.com/products/simcorp-dimension](https://www.simcorp.com/products/simcorp-dimension)
+#### JSON Schema (2)
 
-#### Tags:
+The data models the API reads and writes.
 
- - Asset Management, Financial Services, Investment Data, Portfolio Management
+- [SimCorp Dimension Instrument](https://apis.io/schemas/simcorp-dimension/simcorp-dimension-instrument/)
+- [SimCorp Dimension Portfolio](https://apis.io/schemas/simcorp-dimension/simcorp-dimension-portfolio/)
 
-#### Properties
+#### JSON-LD (1)
 
-- [Documentation](https://developer.simcorp.com/dimension/data-api)
-- [OpenAPI](https://api.simcorp.com/dimension/v1/openapi.json)
-- [Authentication](https://developer.simcorp.com/dimension/authentication)
+Linked-data contexts for the provider's vocabulary.
 
-### SimCorp Dimension Integration API
-API for integrating third-party systems with SimCorp Dimension for data synchronization and workflow automation.
+- [Simcorp Dimension Context](https://apis.io/jsonld/simcorp-dimension/simcorp-dimension-context/)
 
-**Human URL:** [https://www.simcorp.com/products/simcorp-dimension/integration](https://www.simcorp.com/products/simcorp-dimension/integration)
+#### Governance rules (1)
 
-#### Tags:
+Spectral rulesets for the provider's contracts.
 
- - Data Synchronization, Financial Services, Integration, Workflow Automation
+- [SimCorp Dimension — jsonschema rules](https://apis.io/rules/simcorp-dimension/simcorp-dimension-jsonschema-spectral-rules/)
 
-#### Properties
+#### Security (2)
 
-- [Documentation](https://developer.simcorp.com/dimension/integration-api)
-- [OpenAPI](https://api.simcorp.com/dimension/integration/v1/openapi.json)
+Authentication, trust centre, and vulnerability disclosure.
 
-### SimCorp Dimension Analytics API
-API for accessing analytics, performance metrics, risk calculations, and reporting data.
+- [Simcorp Dimension Domain Security](https://apis.io/security/simcorp-dimension/simcorp-dimension-domain-security/)
+- [Simcorp Dimension Trust Center](https://apis.io/security/simcorp-dimension/simcorp-dimension-trust-center/)
 
-**Human URL:** [https://www.simcorp.com/products/simcorp-dimension/analytics](https://www.simcorp.com/products/simcorp-dimension/analytics)
+#### Plans and pricing (1)
 
-#### Tags:
+Published plans, tiers and prices.
 
- - Analytics, Performance, Reporting, Risk Management
+- [Simcorp Dimension Plans Pricing](https://apis.io/plans/simcorp-dimension/simcorp-dimension-plans-pricing/)
 
-#### Properties
+#### Rate limits (1)
 
-- [Documentation](https://developer.simcorp.com/dimension/analytics-api)
-- [OpenAPI](https://api.simcorp.com/dimension/analytics/v1/openapi.json)
-- [RateLimits](https://developer.simcorp.com/dimension/rate-limits)
+Published request limits.
 
-### SimCorp Dimension Web API
-Web API providing HTTP-based interfaces for accessing and manipulating SimCorp Dimension data in real-time.
+- [Simcorp Dimension Rate Limits](https://apis.io/rate-limits/simcorp-dimension/simcorp-dimension-rate-limits/)
 
-**Human URL:** [https://www.simcorp.com/solutions/simcorp-one](https://www.simcorp.com/solutions/simcorp-one)
+#### FinOps (1)
 
-#### Tags:
+What the API costs to run, by operation.
 
- - Investment Management, Real-Time Data, REST, Web API
+- [Simcorp Dimension Finops](https://apis.io/finops/simcorp-dimension/simcorp-dimension-finops/)
 
-#### Properties
+## Where to find this API
 
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.simcorp.com/)
 - [Documentation](https://thesim.dev/)
+- [Getting started](https://thesim.dev/gettingstarted/)
+- [Support](https://www.simcorp.com/about-us/contact)
+- [Blog](https://www.simcorp.com/insights)
+- [Terms of service](https://www.simcorp.com/legal/terms-of-use)
+- [Privacy policy](https://www.simcorp.com/legal/privacy-policy)
+- [GitHub](https://github.com/SimCorp)
 
-### SimCorp Dimension Data Distribution API
-API for distributing and sharing investment data across integrated systems.
+## API Evangelist rating
 
-**Human URL:** [https://www.simcorp.com/solutions/simcorp-one/data-management](https://www.simcorp.com/solutions/simcorp-one/data-management)
+**Kin Score 31.9** — thin · rubric 0.24.0 · scored 2026-10-20
 
-#### Tags:
+| Facet | Score |
+|---|---|
+| Discoverability | 80.4 |
+| Contract quality | 6.7 |
+| Contract governance | 28.0 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 36.8 |
 
- - Data Distribution, Data Sharing, Event Streaming, Integration
+**Agent readiness 6.0** — agent-aware
 
-#### Properties
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
 
-- [Documentation](https://thesim.dev/)
+**Regulatory alignment 27.8** — Securities & Market Data
 
-### SimCorp Dimension Streaming API
-Real-time streaming API for delivering live investment data, market updates, and event-driven notifications.
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/simcorp-dimension/](https://apis.io/providers/simcorp-dimension/).
 
-**Human URL:** [https://www.simcorp.com/solutions/simcorp-one/data-management](https://www.simcorp.com/solutions/simcorp-one/data-management)
+## How this profile is made
 
-#### Tags:
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
- - Event-Driven, Market Data, Real-Time Data, Streaming
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SimCorp Dimension: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
-#### Properties
+## Open an issue
 
-- [Documentation](https://thesim.dev/)
-
-## Common Properties
-
-- [Portal](https://www.simcorp.com/solutions/simcorp-one)
-- [Documentation](https://thesim.dev/)
-- [Partners](https://www.simcorp.com/partners/open-platform-partners)
-- [Support](https://www.dimensionalcommunity.com/insights)
-
-## Maintainers
-
-**FN:** Kin Lane
-
-**Email:** kin@apievangelist.com
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/simcorp-dimension/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
